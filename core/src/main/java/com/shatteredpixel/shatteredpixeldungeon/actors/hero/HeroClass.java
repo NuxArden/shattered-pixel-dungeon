@@ -117,6 +117,7 @@ public enum HeroClass {
 
 		Waterskin waterskin = new Waterskin();
 		waterskin.collect();
+		new TetesanBerkah().quantity(3).collect(); // Projek Arden
 
 		new ScrollOfIdentify().identify();
 
